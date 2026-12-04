@@ -1,0 +1,21 @@
+{
+  "name": "social-island-chat",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Social Island - anonymous 18+ random chat (Phase 1)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server/index.js",
+    "test": "node --test tests/units.test.js tests/chat.test.js tests/http.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "socket.io": "^4.8.1"
+  },
+  "optionalDependencies": {
+    "better-sqlite3": ">=12.0.0"
+  }
+}

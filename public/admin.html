@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Admin - Social Island</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+  <header class="bar">
+    <strong>Social Island admin</strong>
+    <span class="stats" id="stats">Loading...</span>
+  </header>
+
+  <main>
+    <nav class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-tab="reports">Reports</button>
+      <button role="tab" aria-selected="false" data-tab="users">Users</button>
+    </nav>
+
+    <section id="tab-reports">
+      <div class="row">
+        <label for="report-status">Show</label>
+        <select id="report-status">
+          <option value="open">Open reports</option>
+          <option value="actioned">Actioned</option>
+          <option value="dismissed">Dismissed</option>
+          <option value="all">All</option>
+        </select>
+        <button id="reload-reports" type="button">Refresh</button>
+      </div>
+      <div id="reports" class="list"></div>
+    </section>
+
+    <section id="tab-users" hidden>
+      <form class="row" id="user-search">
+        <label for="user-q">Username</label>
+        <input id="user-q" type="search" placeholder="Search by username">
+        <button type="submit">Search</button>
+      </form>
+      <div id="users" class="list"></div>
+    </section>
+  </main>
+
+  <script src="/js/admin.js"></script>
+</body>
+</html>

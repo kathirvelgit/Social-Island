@@ -1,0 +1,131 @@
+:root {
+  --ink: #1e2347;
+  --soft: #565c80;
+  --line: #dfe2ee;
+  --bg: #f4f6fb;
+  --accent: #5846db;
+  --danger: #c2334d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  font: 15px/1.5 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.9rem 1.1rem;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+
+.stats {
+  color: var(--soft);
+  font-size: 0.9rem;
+}
+
+main {
+  width: min(100%, 900px);
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+button,
+select,
+input {
+  font: inherit;
+  padding: 0.5rem 0.8rem;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+button {
+  cursor: pointer;
+}
+
+.tabs button[aria-selected='true'] {
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.list {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.item {
+  padding: 0.9rem 1rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.item h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+}
+
+.item p {
+  margin: 0.15rem 0;
+  color: var(--soft);
+  font-size: 0.92rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.7rem;
+}
+
+.danger {
+  color: var(--danger);
+  border-color: #efc5cd;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.05rem 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--danger);
+  background: #fbe9ed;
+  border-radius: 999px;
+}
+
+.empty {
+  padding: 2rem 1rem;
+  text-align: center;
+  color: var(--soft);
+}
